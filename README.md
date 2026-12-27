@@ -6,7 +6,7 @@
 This repository must stay public: the app downloads from `raw.githubusercontent.com` without signing in.
 
 Manifest URL:
-`https://raw.githubusercontent.com/Qyentra-Labs/sparkly_data/main/manifest.json`
+`https://raw.githubusercontent.com/Qyentra-Labs/SparkyData/main/manifest.json`
 
 ## Publishing new questions
 
