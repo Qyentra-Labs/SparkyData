@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "1.0.0",
+  "minimumAppVersionCode": 1,
+  "publishedAt": "2026-12-27",
+  "questionCount": 40,
+  "questionPackUrl": "https://raw.githubusercontent.com/Qyentra-Labs/sparkly_data/main/questions/questions-v1.0.0.json",
+  "sha256": "c216efe07a4d94050b00eb45dd536d2e3e25bdb31d88d47f9336f3853e404885"
+}

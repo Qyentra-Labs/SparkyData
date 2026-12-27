@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "1.0.0",
+  "decks": [
+    {
+      "id": "first_sparks",
+      "title": "First Sparks",
+      "description": "Light, playful questions to break the ice.",
+      "mood": "playful",
+      "questions": [
+        {
+          "id": "first_sparks_001",
+          "text": "What small thing can instantly make your day better?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_002",
+          "text": "What's a compliment you still remember?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_003",
+          "text": "If tonight had a theme song, what would it be?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_004",
+          "text": "What's a surprisingly specific thing you find attractive?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_005",
+          "text": "What's your ideal spontaneous plan?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "closer",
+      "title": "Closer",
+      "description": "Warm questions for two, to feel a little closer.",
+      "mood": "romantic",
+      "questions": [
+        {
+          "id": "closer_001",
+          "text": "What little gesture makes you feel appreciated?",
+          "intensity": 2,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_002",
+          "text": "When do you feel most understood?",
+          "intensity": 2,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_003",
+          "text": "What's a memory that always makes you smile?",
+          "intensity": 2,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_004",
+          "text": "What does quality time look like to you?",
+          "intensity": 2,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_005",
+          "text": "What's one new experience you'd love to share?",
+          "intensity": 2,
+          "tags": [
+            "romantic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deep_talk",
+      "title": "Deep Talk",
+      "description": "Slow down and talk about what really matters.",
+      "mood": "deep",
+      "questions": [
+        {
+          "id": "deep_talk_001",
+          "text": "What belief have you changed your mind about?",
+          "intensity": 2,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_002",
+          "text": "What part of your life deserves more attention?",
+          "intensity": 2,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_003",
+          "text": "What does feeling at home mean to you?",
+          "intensity": 2,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_004",
+          "text": "What are you learning to be kinder to yourself about?",
+          "intensity": 2,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_005",
+          "text": "What experience changed your perspective?",
+          "intensity": 2,
+          "tags": [
+            "deep"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "besties",
+      "title": "Besties",
+      "description": "For the friends who know you best, or think they do.",
+      "mood": "playful",
+      "questions": [
+        {
+          "id": "besties_001",
+          "text": "What's the funniest thing we've done together?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_002",
+          "text": "Which fictional duo matches our friendship?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_003",
+          "text": "What's a harmless opinion you'll defend forever?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_004",
+          "text": "What should our next ridiculous plan be?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_005",
+          "text": "What's a moment you wish we could replay?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spill_the_tea",
+      "title": "Spill the Tea",
+      "description": "Harmless secrets, funny stories and strong opinions.",
+      "mood": "playful",
+      "questions": [
+        {
+          "id": "spill_the_tea_001",
+          "text": "What's a tiny social rule everyone secretly ignores?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_002",
+          "text": "What's a trend you never understood?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_003",
+          "text": "What's the funniest first impression you've had?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_004",
+          "text": "What's a harmless secret talent you have?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_005",
+          "text": "What's a story that sounds made up but is true?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "would_you_rather",
+      "title": "Would You Rather",
+      "description": "Two choices, no easy way out.",
+      "mood": "playful",
+      "questions": [
+        {
+          "id": "would_you_rather_001",
+          "text": "Would you rather have every weekend free or finish work two hours earlier daily?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_002",
+          "text": "Would you rather always know the perfect thing to say or when to stay quiet?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_003",
+          "text": "Would you rather take a spontaneous road trip or plan a dream holiday?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_004",
+          "text": "Would you rather relive one great day or preview one future day?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_005",
+          "text": "Would you rather cook anything or play any instrument?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "after_hours",
+      "title": "After Hours",
+      "description": "Flirty questions for when the evening gets late.",
+      "mood": "flirty",
+      "questions": [
+        {
+          "id": "after_hours_001",
+          "text": "What's a subtle sign someone has caught your attention?",
+          "intensity": 2,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_002",
+          "text": "What's your idea of a perfectly romantic evening?",
+          "intensity": 2,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_003",
+          "text": "What's more charming: confidence or a great sense of humour?",
+          "intensity": 2,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_004",
+          "text": "What's a little thing that makes a moment feel electric?",
+          "intensity": 2,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_005",
+          "text": "What's your favourite kind of unexpected compliment?",
+          "intensity": 2,
+          "tags": [
+            "flirty"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "party_mode",
+      "title": "Party Mode",
+      "description": "Get the whole group laughing.",
+      "mood": "group",
+      "questions": [
+        {
+          "id": "party_mode_001",
+          "text": "Who here would be best at a completely unplanned holiday?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_002",
+          "text": "What's the most chaotic food combination you enjoy?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_003",
+          "text": "If this group had a reality show, what would it be called?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_004",
+          "text": "Who is most likely to turn a small plan into a big adventure?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_005",
+          "text": "What's one skill everyone should learn for a party?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        }
+      ]
+    }
+  ]
+}
