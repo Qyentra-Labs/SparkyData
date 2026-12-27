@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "1.0.0",
+  "contentVersion": "1.1.0",
   "minimumAppVersionCode": 1,
   "publishedAt": "2026-12-27",
-  "questionCount": 40,
-  "questionPackUrl": "https://raw.githubusercontent.com/Qyentra-Labs/SparkyData/main/questions/questions-v1.0.0.json",
-  "sha256": "c216efe07a4d94050b00eb45dd536d2e3e25bdb31d88d47f9336f3853e404885"
+  "questionCount": 320,
+  "questionPackUrl": "https://raw.githubusercontent.com/Qyentra-Labs/SparkyData/main/questions/questions-v1.1.0.json",
+  "sha256": "47ed5878e5dfae77e31d647bb2bf6054cfa9c4343e60142e68cf5e0b0f5597ce"
 }

@@ -1,0 +1,2630 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "1.1.0",
+  "decks": [
+    {
+      "id": "first_sparks",
+      "title": "First Sparks",
+      "description": "Light, playful questions to break the ice.",
+      "mood": "playful",
+      "questions": [
+        {
+          "id": "first_sparks_001",
+          "text": "What small thing can instantly make your day better?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_002",
+          "text": "What's a compliment you still remember?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_003",
+          "text": "If tonight had a theme song, what would it be?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_004",
+          "text": "What's a surprisingly specific thing you find attractive?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_005",
+          "text": "What's your ideal spontaneous plan?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_006",
+          "text": "What's the best thing you've eaten this month?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_007",
+          "text": "Which song do you never skip?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_008",
+          "text": "Are you more of an early bird or a night owl, and has it ever got you into trouble?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_009",
+          "text": "What's your go-to order at a café?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_010",
+          "text": "What would your perfect lazy Sunday include?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_011",
+          "text": "Which film could you watch again tonight?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_012",
+          "text": "What's the last thing that made you laugh out loud?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_013",
+          "text": "What's a smell that instantly puts you in a good mood?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_014",
+          "text": "If you could teleport anywhere for dinner, where would we go?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_015",
+          "text": "What's something you're weirdly good at?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_016",
+          "text": "Which emoji do you use far too often?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_017",
+          "text": "What did you want to be when you were seven?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_018",
+          "text": "What's the most used app on your phone, honestly?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_019",
+          "text": "Which season suits your personality best?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_020",
+          "text": "What's a small luxury you happily spend money on?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_021",
+          "text": "What's your signature dance move?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_022",
+          "text": "If you had a stall at a market, what would you sell?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_023",
+          "text": "What's the best gift you've ever received?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_024",
+          "text": "Which animal has your exact energy today?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_025",
+          "text": "What's a food you hated as a child and love now?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_026",
+          "text": "What would your friends say is your most typical habit?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_027",
+          "text": "What's the first thing you notice about a new place?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_028",
+          "text": "What's a hobby you'd start tomorrow if you had the time?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_029",
+          "text": "What makes you feel comfortable around someone new?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_030",
+          "text": "What's something people often guess wrong about you?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_031",
+          "text": "Who was your first celebrity crush, and does it still make sense?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_032",
+          "text": "What's the nicest thing a stranger has ever done for you?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_033",
+          "text": "What's a tiny risk you took that paid off?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_034",
+          "text": "What topic could you talk about for an hour without notes?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_035",
+          "text": "What's something you're looking forward to right now?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_036",
+          "text": "Which place from your childhood would you love to show someone?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_037",
+          "text": "What kind of conversation makes you lose track of time?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_038",
+          "text": "What's a question you wish people asked you more often?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_039",
+          "text": "What's the best piece of advice you've actually followed?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "first_sparks_040",
+          "text": "What made you smile this week that you haven't told anyone about?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "closer",
+      "title": "Closer",
+      "description": "Warm questions for two, to feel a little closer.",
+      "mood": "romantic",
+      "questions": [
+        {
+          "id": "closer_001",
+          "text": "What little gesture makes you feel appreciated?",
+          "intensity": 2,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_002",
+          "text": "When do you feel most understood?",
+          "intensity": 2,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_003",
+          "text": "What's a memory that always makes you smile?",
+          "intensity": 2,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_004",
+          "text": "What does quality time look like to you?",
+          "intensity": 2,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_005",
+          "text": "What's one new experience you'd love to share?",
+          "intensity": 2,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_006",
+          "text": "Which song makes you think of someone you care about?",
+          "intensity": 1,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_007",
+          "text": "What's your favourite way to be greeted after a long day?",
+          "intensity": 1,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_008",
+          "text": "Which everyday thing is more fun when we do it together?",
+          "intensity": 1,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_009",
+          "text": "What's your favourite photo of the two of us, or the one we should take?",
+          "intensity": 1,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_010",
+          "text": "What's a meal you'd love us to cook together?",
+          "intensity": 1,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_011",
+          "text": "Where would you take me for a surprise day out?",
+          "intensity": 1,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_012",
+          "text": "What nickname have you secretly liked?",
+          "intensity": 1,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_013",
+          "text": "What's a tradition you'd like us to start?",
+          "intensity": 1,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_014",
+          "text": "What made you curious about me in the beginning?",
+          "intensity": 2,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_015",
+          "text": "What do I do that makes you laugh without meaning to?",
+          "intensity": 2,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_016",
+          "text": "How do you like to be comforted when you're having a bad day?",
+          "intensity": 2,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_017",
+          "text": "What's a small habit of mine you've grown fond of?",
+          "intensity": 2,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_018",
+          "text": "When did you last feel really proud of yourself?",
+          "intensity": 2,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_019",
+          "text": "What helps you relax completely when we're together?",
+          "intensity": 2,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_020",
+          "text": "What's something you'd like us to do more often?",
+          "intensity": 2,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_021",
+          "text": "Which moment with me would you like to live again?",
+          "intensity": 2,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_022",
+          "text": "What does a good hug say that words can't?",
+          "intensity": 2,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_023",
+          "text": "How can I tell when you need some quiet time?",
+          "intensity": 2,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_024",
+          "text": "Which compliment do you never quite believe?",
+          "intensity": 2,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_025",
+          "text": "What did you learn about love from watching your family?",
+          "intensity": 2,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_026",
+          "text": "What's a little promise we could make to each other tonight?",
+          "intensity": 2,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_027",
+          "text": "What do you admire in the way I treat other people?",
+          "intensity": 2,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_028",
+          "text": "When do you feel most like yourself around me?",
+          "intensity": 2,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_029",
+          "text": "What's something kind you did that nobody noticed?",
+          "intensity": 2,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_030",
+          "text": "What are you curious about that you've never asked me?",
+          "intensity": 2,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_031",
+          "text": "What's something you find hard to ask for?",
+          "intensity": 3,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_032",
+          "text": "When have you felt really cared for, without having to say anything?",
+          "intensity": 3,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_033",
+          "text": "What are you afraid to want too much?",
+          "intensity": 3,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_034",
+          "text": "How do you want us to handle it when we disagree?",
+          "intensity": 3,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_035",
+          "text": "What's something you needed to hear when you were younger?",
+          "intensity": 3,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_036",
+          "text": "What part of you takes the longest to trust someone?",
+          "intensity": 3,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_037",
+          "text": "How have you changed since we met?",
+          "intensity": 3,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_038",
+          "text": "What do you hope we'll still be doing in ten years?",
+          "intensity": 3,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_039",
+          "text": "What's something you've been meaning to tell me?",
+          "intensity": 3,
+          "tags": [
+            "romantic"
+          ]
+        },
+        {
+          "id": "closer_040",
+          "text": "What does being loved well look like to you?",
+          "intensity": 3,
+          "tags": [
+            "romantic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deep_talk",
+      "title": "Deep Talk",
+      "description": "Slow down and talk about what really matters.",
+      "mood": "deep",
+      "questions": [
+        {
+          "id": "deep_talk_001",
+          "text": "What belief have you changed your mind about?",
+          "intensity": 2,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_002",
+          "text": "What part of your life deserves more attention?",
+          "intensity": 2,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_003",
+          "text": "What does feeling at home mean to you?",
+          "intensity": 2,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_004",
+          "text": "What are you learning to be kinder to yourself about?",
+          "intensity": 2,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_005",
+          "text": "What experience changed your perspective?",
+          "intensity": 2,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_006",
+          "text": "What's a simple pleasure you never get tired of?",
+          "intensity": 1,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_007",
+          "text": "Which book, film or song came to you at exactly the right time?",
+          "intensity": 1,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_008",
+          "text": "What place helps you think clearly?",
+          "intensity": 1,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_009",
+          "text": "What's a question you've been turning over in your mind lately?",
+          "intensity": 1,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_010",
+          "text": "What would you do differently if nobody could judge you?",
+          "intensity": 2,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_011",
+          "text": "Which of your values has cost you something?",
+          "intensity": 2,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_012",
+          "text": "What do you know now that you wish you'd known five years ago?",
+          "intensity": 2,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_013",
+          "text": "Who shaped you without ever realising it?",
+          "intensity": 2,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_014",
+          "text": "What does success mean to you these days?",
+          "intensity": 2,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_015",
+          "text": "When do you feel most alive?",
+          "intensity": 2,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_016",
+          "text": "What's a compliment you'd like to deserve?",
+          "intensity": 2,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_017",
+          "text": "What are you holding on to that you could let go of?",
+          "intensity": 2,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_018",
+          "text": "What's something ordinary that you would miss terribly?",
+          "intensity": 2,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_019",
+          "text": "How do you know when it's time to walk away?",
+          "intensity": 2,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_020",
+          "text": "What have you forgiven that once felt unforgivable?",
+          "intensity": 2,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_021",
+          "text": "What's a decision you're glad you didn't rush?",
+          "intensity": 2,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_022",
+          "text": "Which fear has followed you the longest?",
+          "intensity": 2,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_023",
+          "text": "What does a good life look like on a normal Tuesday?",
+          "intensity": 2,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_024",
+          "text": "What are you proud of that would never appear on a CV?",
+          "intensity": 2,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_025",
+          "text": "What do you think people misunderstand about happiness?",
+          "intensity": 2,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_026",
+          "text": "When did you last change direction, and what gave you the courage?",
+          "intensity": 2,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_027",
+          "text": "What's a loss that taught you something you still use?",
+          "intensity": 3,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_028",
+          "text": "What would you like to be remembered for?",
+          "intensity": 3,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_029",
+          "text": "What conversation have you been putting off?",
+          "intensity": 3,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_030",
+          "text": "If you could ask one person in your life for complete honesty, who would it be?",
+          "intensity": 3,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_031",
+          "text": "What do you still find hard to forgive yourself for?",
+          "intensity": 3,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_032",
+          "text": "What have you outgrown but not yet said goodbye to?",
+          "intensity": 3,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_033",
+          "text": "When have you felt loneliest, and what helped?",
+          "intensity": 3,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_034",
+          "text": "What truth took you a long time to accept?",
+          "intensity": 3,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_035",
+          "text": "What would your younger self think of you today?",
+          "intensity": 3,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_036",
+          "text": "What are you pretending not to know?",
+          "intensity": 3,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_037",
+          "text": "If you had only one year left, what would you stop doing tomorrow?",
+          "intensity": 3,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_038",
+          "text": "What does being brave look like in your life right now?",
+          "intensity": 3,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_039",
+          "text": "What do you believe in, even without any proof?",
+          "intensity": 3,
+          "tags": [
+            "deep"
+          ]
+        },
+        {
+          "id": "deep_talk_040",
+          "text": "What would you want to say to someone you can no longer talk to?",
+          "intensity": 3,
+          "tags": [
+            "deep"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "besties",
+      "title": "Besties",
+      "description": "For the friends who know you best, or think they do.",
+      "mood": "playful",
+      "questions": [
+        {
+          "id": "besties_001",
+          "text": "What's the funniest thing we've done together?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_002",
+          "text": "Which fictional duo matches our friendship?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_003",
+          "text": "What's a harmless opinion you'll defend forever?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_004",
+          "text": "What should our next ridiculous plan be?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_005",
+          "text": "What's a moment you wish we could replay?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_006",
+          "text": "What's our friendship's unofficial theme song?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_007",
+          "text": "Which of us would survive longer on a desert island, and why?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_008",
+          "text": "What's an inside joke nobody else would ever understand?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_009",
+          "text": "If we opened a shop together, what would we sell?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_010",
+          "text": "What would I definitely get arrested for in a comedy film?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_011",
+          "text": "Which of us takes longer to get ready, and what's really going on in there?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_012",
+          "text": "What's my most predictable text message?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_013",
+          "text": "If we swapped lives for a day, what would you do first?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_014",
+          "text": "What food should be named after me?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_015",
+          "text": "Which emoji sums me up?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_016",
+          "text": "What's the worst outfit you've ever let me leave the house in?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_017",
+          "text": "What would our podcast be called?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_018",
+          "text": "What's the most useless thing you know about me?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_019",
+          "text": "Which quiz subject would we win together, and which would end us?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_020",
+          "text": "If I were a dog, what breed would I be?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_021",
+          "text": "What's the best meal we've ever shared?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_022",
+          "text": "Who would play us in the film of our friendship?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_023",
+          "text": "What's my catchphrase, even if I'd deny it?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_024",
+          "text": "When did you realise we were going to be proper friends?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_025",
+          "text": "What did you honestly think of me when we first met?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_026",
+          "text": "What's something I've talked you into that you're glad about?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_027",
+          "text": "What's the best advice I've ever given you, and did you follow it?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_028",
+          "text": "What have you told only me?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_029",
+          "text": "What's something I'm better at than I think?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_030",
+          "text": "Which adventure do we keep talking about but never book?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_031",
+          "text": "What's one thing we'll still be laughing about at eighty?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_032",
+          "text": "When was I there for you without knowing how much it mattered?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_033",
+          "text": "What have you learnt about friendship the hard way?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_034",
+          "text": "What do you defend me about when I'm not in the room?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_035",
+          "text": "What's a rule every good friendship needs?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_036",
+          "text": "What do you value in our friendship that we never say out loud?",
+          "intensity": 3,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_037",
+          "text": "Is there something you wish I'd asked you about sooner?",
+          "intensity": 3,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_038",
+          "text": "How has our friendship changed you?",
+          "intensity": 3,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_039",
+          "text": "When do you find it hard to ask me for help?",
+          "intensity": 3,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "besties_040",
+          "text": "What do you hope never changes between us?",
+          "intensity": 3,
+          "tags": [
+            "playful"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spill_the_tea",
+      "title": "Spill the Tea",
+      "description": "Harmless secrets, funny stories and strong opinions.",
+      "mood": "playful",
+      "questions": [
+        {
+          "id": "spill_the_tea_001",
+          "text": "What's a tiny social rule everyone secretly ignores?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_002",
+          "text": "What's a trend you never understood?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_003",
+          "text": "What's the funniest first impression you've had?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_004",
+          "text": "What's a harmless secret talent you have?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_005",
+          "text": "What's a story that sounds made up but is true?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_006",
+          "text": "What's the pettiest reason you've ever gone off someone?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_007",
+          "text": "What do you pretend to like just to be polite?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_008",
+          "text": "What's the longest you've kept a conversation going without knowing the person's name?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_009",
+          "text": "Which popular film do you think is overrated?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_010",
+          "text": "What's your most dramatic reaction to something tiny?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_011",
+          "text": "What's your strangest habit when nobody else is home?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_012",
+          "text": "What's the worst excuse you've ever used, and did it work?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_013",
+          "text": "Which food opinion could end a friendship?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_014",
+          "text": "What's the strangest thing in your search history this month?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_015",
+          "text": "Have you ever regifted a present, and did anyone find out?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_016",
+          "text": "What's the most embarrassing song on your playlist?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_017",
+          "text": "What's the silliest thing you've ever argued about?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_018",
+          "text": "Which reality show would you secretly love to be on?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_019",
+          "text": "What's a white lie you tell every single week?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_020",
+          "text": "What have you broken and quietly never mentioned?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_021",
+          "text": "What's your guiltiest snack after midnight?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_022",
+          "text": "What's the worst haircut you've ever had, and who's to blame?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_023",
+          "text": "What's the most awkward message you've sent to the wrong person?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_024",
+          "text": "Which household chore do you pretend you've forgotten?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_025",
+          "text": "What's something everyone seems to enjoy except you?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_026",
+          "text": "What's the oddest thing you believed as a child?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_027",
+          "text": "What's the most trouble you ever got into at school?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_028",
+          "text": "What's a rumour about you that was completely wrong?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_029",
+          "text": "Have you ever pretended to be ill to get out of something?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_030",
+          "text": "What's the worst date or party you've ever sat through?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_031",
+          "text": "What's the most childish thing you still do?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_032",
+          "text": "When did you last laugh at exactly the wrong moment?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_033",
+          "text": "What's a secret you kept that turned out to be no big deal?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_034",
+          "text": "What's the boldest thing you've ever done to impress someone?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_035",
+          "text": "Which famous person do you have an unreasonable grudge against?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_036",
+          "text": "What's something you did at work that your boss never found out about?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_037",
+          "text": "What's the best piece of gossip you've ever heard about yourself?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_038",
+          "text": "What's your most irrational jealousy?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_039",
+          "text": "Which of your own opinions would surprise people most?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "spill_the_tea_040",
+          "text": "What's something you've never admitted to this group?",
+          "intensity": 3,
+          "tags": [
+            "playful"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "would_you_rather",
+      "title": "Would You Rather",
+      "description": "Two choices, no easy way out.",
+      "mood": "playful",
+      "questions": [
+        {
+          "id": "would_you_rather_001",
+          "text": "Would you rather have every weekend free or finish work two hours earlier daily?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_002",
+          "text": "Would you rather always know the perfect thing to say or when to stay quiet?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_003",
+          "text": "Would you rather take a spontaneous road trip or plan a dream holiday?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_004",
+          "text": "Would you rather relive one great day or preview one future day?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_005",
+          "text": "Would you rather cook anything or play any instrument?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_006",
+          "text": "Would you rather give up music for a month or your favourite food for a year?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_007",
+          "text": "Would you rather always be ten minutes late or an hour early?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_008",
+          "text": "Would you rather be able to fly slowly or be invisible for five minutes a day?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_009",
+          "text": "Would you rather live by the sea or in the mountains?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_010",
+          "text": "Would you rather speak every language or talk to animals?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_011",
+          "text": "Would you rather have a personal chef or a personal driver?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_012",
+          "text": "Would you rather sing everything you say or dance everywhere you go?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_013",
+          "text": "Would you rather never queue again or never have to charge your phone?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_014",
+          "text": "Would you rather explore the deep ocean or outer space?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_015",
+          "text": "Would you rather have it always be summer or always be autumn?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_016",
+          "text": "Would you rather lose your keys every week or your phone once a year?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_017",
+          "text": "Would you rather have a rewind button or a pause button for your life?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_018",
+          "text": "Would you rather eat only breakfast food or only dinner food forever?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_019",
+          "text": "Would you rather be the funniest person in the room or the best listener?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_020",
+          "text": "Would you rather live in a treehouse or on a boat?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_021",
+          "text": "Would you rather win a small prize every day or one big prize in ten years?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_022",
+          "text": "Would you rather have a famous best friend or be a little bit famous yourself?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_023",
+          "text": "Would you rather travel a hundred years back or a hundred years forward?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_024",
+          "text": "Would you rather wear pyjamas or a ball gown to every occasion?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_025",
+          "text": "Would you rather have free flights or free restaurants for life?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_026",
+          "text": "Would you rather only whisper or only shout for a whole week?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_027",
+          "text": "Would you rather sleep perfectly every night or never need to sleep at all?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_028",
+          "text": "Would you rather have a home cinema or a secret library?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_029",
+          "text": "Would you rather camp in the rain or share a hotel room with a snorer?",
+          "intensity": 1,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_030",
+          "text": "Would you rather have more time or more money right now?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_031",
+          "text": "Would you rather be admired by many people or truly known by one?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_032",
+          "text": "Would you rather do work you love for little pay or dull work for a fortune?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_033",
+          "text": "Would you rather forget your most embarrassing moment or have everyone else forget it?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_034",
+          "text": "Would you rather keep your oldest friends or meet your next great friend tomorrow?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_035",
+          "text": "Would you rather know how your story ends or be surprised?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_036",
+          "text": "Would you rather live in one city forever or move every year?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_037",
+          "text": "Would you rather give up social media or give up films and series?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_038",
+          "text": "Would you rather always say what you think or never be able to argue?",
+          "intensity": 2,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_039",
+          "text": "Would you rather hear a hard truth or be left in peace?",
+          "intensity": 3,
+          "tags": [
+            "playful"
+          ]
+        },
+        {
+          "id": "would_you_rather_040",
+          "text": "Would you rather change one thing in your past or be promised one thing in your future?",
+          "intensity": 3,
+          "tags": [
+            "playful"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "after_hours",
+      "title": "After Hours",
+      "description": "Flirty questions for when the evening gets late.",
+      "mood": "flirty",
+      "questions": [
+        {
+          "id": "after_hours_001",
+          "text": "What's a subtle sign someone has caught your attention?",
+          "intensity": 2,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_002",
+          "text": "What's your idea of a perfectly romantic evening?",
+          "intensity": 2,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_003",
+          "text": "What's more charming: confidence or a great sense of humour?",
+          "intensity": 2,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_004",
+          "text": "What's a little thing that makes a moment feel electric?",
+          "intensity": 2,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_005",
+          "text": "What's your favourite kind of unexpected compliment?",
+          "intensity": 2,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_006",
+          "text": "What song would you put on to set the mood?",
+          "intensity": 1,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_007",
+          "text": "Candlelight, city lights or starlight?",
+          "intensity": 1,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_008",
+          "text": "What outfit makes you feel most attractive?",
+          "intensity": 1,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_009",
+          "text": "What's the best place for a first kiss?",
+          "intensity": 1,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_010",
+          "text": "Are you more likely to make the first move or drop hints?",
+          "intensity": 1,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_011",
+          "text": "What's your favourite thing to wear on a night in?",
+          "intensity": 1,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_012",
+          "text": "What scent do you find hard to resist?",
+          "intensity": 1,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_013",
+          "text": "Which film couple has the best chemistry?",
+          "intensity": 1,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_014",
+          "text": "Slow dance in the kitchen or a late-night walk?",
+          "intensity": 1,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_015",
+          "text": "What's the smoothest line anyone has ever used on you?",
+          "intensity": 1,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_016",
+          "text": "What makes someone instantly more attractive when they talk?",
+          "intensity": 2,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_017",
+          "text": "Which romantic gesture completely won you over?",
+          "intensity": 2,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_018",
+          "text": "What do you do when you like someone and don't want it to show?",
+          "intensity": 2,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_019",
+          "text": "How do you like to be flirted with?",
+          "intensity": 2,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_020",
+          "text": "Which kiss do you still think about?",
+          "intensity": 2,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_021",
+          "text": "Forehead kisses, holding hands or a long hug?",
+          "intensity": 2,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_022",
+          "text": "What can a look across the room tell you?",
+          "intensity": 2,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_023",
+          "text": "What's something innocent that you find surprisingly sexy?",
+          "intensity": 2,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_024",
+          "text": "What would our perfect night away look like?",
+          "intensity": 2,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_025",
+          "text": "What message would you love to wake up to?",
+          "intensity": 2,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_026",
+          "text": "What's a compliment that would make you blush?",
+          "intensity": 2,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_027",
+          "text": "What's better: the anticipation or the moment itself?",
+          "intensity": 2,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_028",
+          "text": "What's your secret weapon when you're flirting?",
+          "intensity": 2,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_029",
+          "text": "What do you find attractive now that you never used to notice?",
+          "intensity": 2,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_030",
+          "text": "What kind of touch relaxes you straight away?",
+          "intensity": 2,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_031",
+          "text": "How long do you like a kiss to last?",
+          "intensity": 2,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_032",
+          "text": "What's the most daring message you've ever sent to someone you liked?",
+          "intensity": 2,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_033",
+          "text": "Which of your features do you secretly love?",
+          "intensity": 2,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_034",
+          "text": "What would you whisper to me in a crowded room?",
+          "intensity": 2,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_035",
+          "text": "What helps you feel relaxed enough to let go with someone?",
+          "intensity": 3,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_036",
+          "text": "What makes the difference between attraction and real desire for you?",
+          "intensity": 3,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_037",
+          "text": "What's something romantic you've always wanted to try?",
+          "intensity": 3,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_038",
+          "text": "How do you like someone to show that they want you?",
+          "intensity": 3,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_039",
+          "text": "What have you learnt about what you want from a partner?",
+          "intensity": 3,
+          "tags": [
+            "flirty"
+          ]
+        },
+        {
+          "id": "after_hours_040",
+          "text": "When do you feel most wanted?",
+          "intensity": 3,
+          "tags": [
+            "flirty"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "party_mode",
+      "title": "Party Mode",
+      "description": "Get the whole group laughing.",
+      "mood": "group",
+      "questions": [
+        {
+          "id": "party_mode_001",
+          "text": "Who here would be best at a completely unplanned holiday?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_002",
+          "text": "What's the most chaotic food combination you enjoy?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_003",
+          "text": "If this group had a reality show, what would it be called?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_004",
+          "text": "Who is most likely to turn a small plan into a big adventure?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_005",
+          "text": "What's one skill everyone should learn for a party?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_006",
+          "text": "Who here would last longest without their phone?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_007",
+          "text": "Who would you call first if you had to hide a llama?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_008",
+          "text": "Everyone point: who gives the best hugs?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_009",
+          "text": "If this group were a band, who would play what?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_010",
+          "text": "Who is most likely to become famous by accident?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_011",
+          "text": "What's the best karaoke song for this group?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_012",
+          "text": "Who here would win a cooking show, and who would set off the smoke alarm?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_013",
+          "text": "If we were stuck in a lift together, who would panic and who would tell jokes?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_014",
+          "text": "Who is most likely to fall asleep first tonight?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_015",
+          "text": "Describe the person on your left in three kind words.",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_016",
+          "text": "Who would be the best leader in a zombie apocalypse?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_017",
+          "text": "What would be this group's Olympic sport?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_018",
+          "text": "Who has the most contagious laugh?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_019",
+          "text": "If we all swapped jobs tomorrow, who would be sacked first?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_020",
+          "text": "Who tells the longest stories?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_021",
+          "text": "Which cartoon character does each person here remind you of?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_022",
+          "text": "Who is most likely to reply to a message three weeks later?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_023",
+          "text": "What would be on this group's flag?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_024",
+          "text": "Who here would you trust to choose your outfit?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_025",
+          "text": "What's the worst holiday this group could possibly book?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_026",
+          "text": "Who is most likely to befriend the taxi driver?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_027",
+          "text": "Do your best impression of someone here. Who is it?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_028",
+          "text": "Which three things would this group take to a desert island?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_029",
+          "text": "Who would talk their way out of a parking ticket?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_030",
+          "text": "What's a new house rule for the rest of tonight?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_031",
+          "text": "Who is secretly the most competitive person here?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_032",
+          "text": "If we wrote a cookbook together, what would be your page?",
+          "intensity": 1,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_033",
+          "text": "Who here surprised you most once you got to know them?",
+          "intensity": 2,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_034",
+          "text": "What's your favourite memory with someone in this room?",
+          "intensity": 2,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_035",
+          "text": "Whose advice here would you follow without asking why?",
+          "intensity": 2,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_036",
+          "text": "Who here has a talent the rest of us should see tonight?",
+          "intensity": 2,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_037",
+          "text": "Who here makes everyone feel welcome, and how do they do it?",
+          "intensity": 2,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_038",
+          "text": "What should this group do together before the year is over?",
+          "intensity": 2,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_039",
+          "text": "Which small thing did someone here do that you've never forgotten?",
+          "intensity": 2,
+          "tags": [
+            "group"
+          ]
+        },
+        {
+          "id": "party_mode_040",
+          "text": "What would you like to thank someone in this room for?",
+          "intensity": 3,
+          "tags": [
+            "group"
+          ]
+        }
+      ]
+    }
+  ]
+}
